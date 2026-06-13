@@ -1,0 +1,137 @@
+/* ==========================================================================
+   1. RESETEO Y CONFIGURACIÓN GENERAL
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* Aplicamos Plus Jakarta Sans como fuente base para todo el sitio */
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #f4f6f4; /* Un fondo gris verdoso muy sutil y limpio */
+    color: #2c3e2e; /* Texto color verde bosque oscuro */
+    line-height: 1.6;
+}
+
+/* Contenedor principal para centrar la web y darle estructura de tarjeta */
+.main-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); /* Sombra suave moderna */
+    overflow: hidden;
+}
+
+/* ==========================================================================
+   2. HEADER Y NAVEGACIÓN
+   ========================================================================== */
+.header {
+    display: block;
+    padding: 30px 40px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e8ebe8;
+    text-align: center;
+}
+
+.logo-title {
+    /* Aplicamos Playfair Display para el título principal con un peso semi-bold */
+    font-family: 'Playfair Display', serif;
+    font-size: 2.6rem;
+    font-weight: 600;
+    color: #1b4332; /* Verde bosque sofisticado */
+    letter-spacing: -0.2px;
+    margin-bottom: 15px;
+}
+
+.nav-bar ul {
+    list-style: none;
+    display: block;
+    text-align: center;
+}
+
+.nav-bar ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #52b788; /* Verde acento vibrante */
+    font-weight: 600;
+    font-size: 0.95rem; /* Ajustado ligeramente para balancear la nueva fuente */
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    transition: color 0.3s ease;
+    padding: 5px 10px;
+}
+
+.nav-link:hover {
+    color: #1b4332; /* Oscurece al pasar el cursor */
+}
+
+/* ==========================================================================
+   3. CONTENIDO PRINCIPAL (HERO SECTION)
+   ========================================================================== */
+.content-wrapper {
+    padding: 40px;
+}
+
+.hero-section {
+    background-color: #f8f9fa;
+    border-radius: 12px;
+    padding: 40px;
+    text-align: center;
+}
+
+.hero-text-box {
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+}
+
+.welcome-text {
+    font-size: 1.2rem;
+    color: #40514e;
+    font-weight: 400;
+    letter-spacing: -0.1px;
+}
+
+/* Envoltura de la imagen para darle estilo de galería de revista */
+.hero-image-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.logo-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+/* Efecto interactivo moderno al pasar el cursor sobre la imagen */
+.hero-image-wrapper:hover .vivero-image {
+    transform: scale(1.03);
+}
+
+/* ==========================================================================
+   4. FOOTER
+   ========================================================================== */
+.footer {
+    background-color: #1b4332; /* Fondo oscuro verde */
+    color: #dbf3e5;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+.footer-inner p {
+    opacity: 0.8;
+}
